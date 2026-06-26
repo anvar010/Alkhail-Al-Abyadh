@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Alkhail Al Abyadh">
+  <circle cx="100" cy="100" r="96" fill="#0A2540"></circle>
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#C8A24B" stroke-width="2"></circle>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#1B4F8A" stroke-width="1"></circle>
+  <g transform="translate(28,18) scale(0.72)">
+    <path fill="#ffffff" d="M150 174 C150 150 150 122 143 98 C137 78 124 63 105 55 C108 48 108 39 114 32 C116 29 113 25 109 27 C100 31 92 37 87 46 C81 41 73 41 66 46 C72 51 74 58 71 65 C57 79 47 96 46 114 C45 122 50 128 57 127 C63 126 68 121 70 114 C75 121 81 125 88 128 C95 139 97 154 97 174 Z"></path>
+    <path fill="none" stroke="#C8A24B" stroke-width="3" stroke-linecap="round" d="M116 70 C126 86 130 110 128 138"></path>
+    <circle cx="88" cy="62" r="3.4" fill="#0A2540"></circle>
+  </g>
+</svg>
